@@ -4,6 +4,8 @@ allegati/parte-ii-allegato-ii.txt	all_parte-ii-allegato-ii	https://www.normattiv
 allegati/parte-ii-allegato-iii.txt	all_parte-ii-allegato-iii	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152
 allegati/parte-ii-allegato-iv.txt	all_parte-ii-allegato-iv	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152
 allegati/parte-ii-allegato-v.txt	all_parte-ii-allegato-v	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152
+allegati/parte-ii-allegato-vi.txt	all_parte-ii-allegato-vi	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152
+allegati/parte-ii-allegato-vii.txt	all_parte-ii-allegato-vii	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152
 allegati/parte-iii-allegato-1.txt	all_parte-iii-allegato-1	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152
 allegati/parte-iii-allegato-10.txt	all_parte-iii-allegato-10	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152
 allegati/parte-iii-allegato-11.txt	all_parte-iii-allegato-11	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152
@@ -52,6 +54,11 @@ allegati/parte-vi-riepilogo-allegati.txt	all_parte-vi-riepilogo-allegati	https:/
 articoli/0000-0099/art-0001.txt	art_1	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art1
 articoli/0000-0099/art-0002.txt	art_2	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art2
 articoli/0000-0099/art-0003.txt	art_3	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art3
+articoli/0000-0099/art-0003-bis.txt	art_3-bis	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art3bis
+articoli/0000-0099/art-0003-quater.txt	art_3-quater	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art3quater
+articoli/0000-0099/art-0003-quinquies.txt	art_3-quinquies	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art3quinquies
+articoli/0000-0099/art-0003-sexies.txt	art_3-sexies	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art3sexies
+articoli/0000-0099/art-0003-ter.txt	art_3-ter	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art3ter
 articoli/0000-0099/art-0004.txt	art_4	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art4
 articoli/0000-0099/art-0005.txt	art_5	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art5
 articoli/0000-0099/art-0006.txt	art_6	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art6
@@ -230,6 +237,7 @@ articoli/0100-0199/art-0178.txt	art_178	https://www.normattiva.it/uri-res/N2Ls?u
 articoli/0100-0199/art-0179.txt	art_179	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art179
 articoli/0100-0199/art-0180.txt	art_180	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art180
 articoli/0100-0199/art-0181.txt	art_181	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art181
+articoli/0100-0199/art-0181-bis.txt	art_181-bis	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art181bis
 articoli/0100-0199/art-0182.txt	art_182	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art182
 articoli/0100-0199/art-0183.txt	art_183	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art183
 articoli/0100-0199/art-0184.txt	art_184	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art184
@@ -255,6 +263,7 @@ articoli/0200-0299/art-0203.txt	art_203	https://www.normattiva.it/uri-res/N2Ls?u
 articoli/0200-0299/art-0204.txt	art_204	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art204
 articoli/0200-0299/art-0205.txt	art_205	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art205
 articoli/0200-0299/art-0206.txt	art_206	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art206
+articoli/0200-0299/art-0206-bis.txt	art_206-bis	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art206bis
 articoli/0200-0299/art-0207.txt	art_207	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art207
 articoli/0200-0299/art-0208.txt	art_208	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art208
 articoli/0200-0299/art-0209.txt	art_209	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art209
@@ -301,6 +310,7 @@ articoli/0200-0299/art-0249.txt	art_249	https://www.normattiva.it/uri-res/N2Ls?u
 articoli/0200-0299/art-0250.txt	art_250	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art250
 articoli/0200-0299/art-0251.txt	art_251	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art251
 articoli/0200-0299/art-0252.txt	art_252	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art252
+articoli/0200-0299/art-0252-bis.txt	art_252-bis	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art252bis
 articoli/0200-0299/art-0253.txt	art_253	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art253
 articoli/0200-0299/art-0254.txt	art_254	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art254
 articoli/0200-0299/art-0255.txt	art_255	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art255
