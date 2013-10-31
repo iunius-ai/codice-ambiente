@@ -1,8 +1,8 @@
 Art. 193
 (Trasporto dei rifiuti)
 
-1. Per gli enti e le imprese che raccolgono e trasportano i propri rifiuti non pericolosi di cui all'articolo 212, comma 8, e che non aderiscono su base volontaria al sistema di controllo della tracciabilita' dei rifiuti (SISTRI) di cui all'articolo 188-bis, comma 2, lett.
-a) i rifiuti devono essere accompagnati da un formulario di identificazione dal quale devono risultare almeno i seguenti dati: a) nome ed indirizzo del produttore dei rifiuti e del detentore;
+1. Per gli enti e le imprese che raccolgono e trasportano rifiuti e non sono obbligati o non aderiscono volontariamente al sistema di controllo della tracciabilita' dei rifiuti (SISTRI) di cui all'articolo 188-bis, comma 2, lettera a), i rifiuti devono essere accompagnati da un formulario di identificazione dal quale devono risultare almeno i seguenti dati:
+a) nome ed indirizzo del produttore dei rifiuti e del detentore;
 b) origine, tipologia e quantita' del rifiuto;
 c) impianto di destinazione;
 d) data e percorso dell'istradamento;
